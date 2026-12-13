@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Enya's Website</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=3" />
 </head>
 
 <body>
@@ -45,67 +45,46 @@
     <section id="projects" class="section projects-section">
       <h1>My Projects</h1>
 
-      <a href="https://jumpstart-2024.github.io/react-3d-project/" target="_blank" class="project-link">
-        <div class="project-box">
-          <div class="project-description">
-            <h2>3D Website</h2>
-            <p>
-              This was a project from one of my first internships. I built an
-              interactive 3D website for the Freedom Company and the
-              Vanderbilt Fab Lab using Three.js and React. The site features
-              custom 3D models, dynamic lighting, and interactive navigation
-              that allows users to explore spatial environments. This project
-              demonstrates computational approaches to immersive web
-              experiences and user engagement through spatial design.
-            </p>
-          </div>
-          <div class="project-image">
-            <img src="Images/3D_Web.png" alt="3D Website image" />
-          </div>
+      <div class="carousel" aria-label="Projects">
+        <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
+        <div class="carousel-track">
+          <article class="gallery-card">
+            <div class="gallery-image">
+              <img src="Images/3D_Web.png" alt="3D website" />
+            </div>
+            <div class="gallery-text">
+              <h2>3D Website</h2>
+              <p class="gallery-meta">Jumpstart internship · React, Three.js</p>
+              <p>I built an interactive 3D website for the Freedom Company and the Vanderbilt Fab Lab using Three.js and React. The site features custom 3D models, dynamic lighting, and interactive navigation that lets users explore spatial environments.</p>
+              <p><a href="https://jumpstart-2024.github.io/react-3d-project/" class="web-link" target="_blank">Visit the site →</a></p>
+            </div>
+          </article>
+          <article class="gallery-card">
+            <div class="gallery-image">
+              <img src="Images/Snake_Main.png" alt="Snake game" />
+            </div>
+            <div class="gallery-text">
+              <h2>Snake Game Recreation</h2>
+              <p class="gallery-meta">Iron Galaxy Studios internship · easy68k assembly</p>
+              <p>I recreated the classic Snake game in easy68k assembly language. This low-level implementation required managing memory directly, implementing game loop logic, and handling real-time user input. Feel free to clone it and give it a try!</p>
+              <p><a href="https://github.com/EnyaBu/Assembly-Snake-Game" class="web-link" target="_blank">View on GitHub →</a></p>
+            </div>
+          </article>
+          <article class="gallery-card">
+            <div class="gallery-image contain">
+              <img src="Images/ArrowzTeam.png" alt="Arrowz team" />
+            </div>
+            <div class="gallery-text">
+              <h2>Arrowz Notes App</h2>
+              <p class="gallery-meta">Founding technical lead · React Native, Expo</p>
+              <p>I designed and built a guided note-taking app that supports mental health through structured reflection, implementing research-backed intervention strategies. I contributed to product strategy, prototyping, and led technical development.</p>
+              <p><a href="https://apps.apple.com/us/app/arrowz-notes/id6740894328" class="web-link" target="_blank">View on the App Store →</a></p>
+            </div>
+          </article>
         </div>
-      </a>
-
-      <a href="https://github.com/EnyaBu/Assembly-Snake-Game" target="_blank" class="project-link">
-        <div class="project-box">
-          <div class="project-description">
-            <h2>Snake Game Recreation</h2>
-            <p>
-              During my internship at Iron Galaxy Studios, I recreated the
-              classic Snake game in easy68k assembly language. This low-level
-              implementation required managing memory directly, implementing
-              game loop logic, and handling real-time user input processing.
-              The project demonstrates understanding of fundamental computer
-              architecture and systems programming. Feel free to clone it and
-              give it a try!
-            </p>
-          </div>
-          <div class="project-image">
-            <img src="Images/Snake_Main.png" alt="Snake Game" />
-          </div>
-        </div>
-      </a>
-
-      <a href="https://apps.apple.com/us/app/arrowz-notes/id6740894328" target="_blank" class="project-link">
-        <div class="project-box">
-          <div class="project-description">
-            <h2>Arrowz Notes App</h2>
-            <p>
-              As founding technical lead for this student-run startup at
-              Vanderbilt, I designed and built a guided note-taking
-              application aimed at supporting mental health through structured
-              reflection. Built with React Native and Expo, the app implements
-              research-backed intervention strategies and features an
-              intuitive interface. I contributed to product strategy,
-              brainstormed prototypes, and led technical development. This
-              project merges HCI research principles with real-world
-              application design.
-            </p>
-          </div>
-          <div class="project-image">
-            <img src="Images/ArrowzTeam.png" alt="Project Preview" />
-          </div>
-        </div>
-      </a>
+        <button class="carousel-btn next" aria-label="Next">&#8250;</button>
+        <p class="carousel-count"></p>
+      </div>
     </section>
 
     <!-- INDUSTRY EXPERIENCE SECTION -->
@@ -267,53 +246,46 @@
 
       <h2 style="padding-top: 40px; font-size: 1.8rem; color: var(--cream);">Publications & Writing Samples</h2>
 
-      <a href="https://doi.org/10.54941/ahfe1008262" target="_blank" class="project-link">
-        <div class="project-box">
-          <div class="project-description">
-            <h2>E Contextibus Unum: When Should Your AI Share Your Information With Others?</h2>
-            <p><strong>Bullard, E.</strong>, Chen, X. (2026). Published in Human Factors in Design, Engineering,
-              and Computing, AHFE 2026 International Conference, AHFE Open Access vol. 238. This first-author paper
-              examines when users accept LLMs sharing their conversation histories.</p>
-          </div>
-          <div class="project-image">
-            <img src="Images/contextibus-img.png" alt="E Contextibus Unum paper" />
-          </div>
+      <div class="carousel compact" aria-label="Publications">
+        <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
+        <div class="carousel-track">
+          <article class="gallery-card">
+            <div class="gallery-image">
+              <img src="Images/contextibus-img.png" alt="E Contextibus Unum paper" />
+            </div>
+            <div class="gallery-text">
+              <h2>E Contextibus Unum: When Should Your AI Share Your Information With Others?</h2>
+              <p class="gallery-meta">AHFE 2026 · First author</p>
+              <p><strong>Bullard, E.</strong>, Chen, X. (2026). Human Factors in Design, Engineering, and Computing, AHFE Open Access vol. 238.</p>
+              <p><a href="https://doi.org/10.54941/ahfe1008262" class="web-link" target="_blank">Read the paper (DOI) →</a></p>
+            </div>
+          </article>
+          <article class="gallery-card">
+            <div class="gallery-image">
+              <img src="Images/sensors-img.png" alt="SPAR paper in Sensors" />
+            </div>
+            <div class="gallery-text">
+              <h2>Skill Profiling with Attributable Reasoning (SPAR): A Wearable Analysis System for Boxing</h2>
+              <p class="gallery-meta"><em>Sensors</em> 2026 · Co-author</p>
+              <p>Khan, N., Wang, H. D., <strong>Bullard, E. F.</strong>, Ghosh, R., Haan, R., Agrawal, A., Ma, M., &amp; Sarkar, N. (2026). <em>Sensors</em>, 26(23), 7742.</p>
+              <p><a href="https://doi.org/10.3390/s26237742" class="web-link" target="_blank">Read the paper (DOI) →</a></p>
+            </div>
+          </article>
+          <article class="gallery-card">
+            <div class="gallery-image">
+              <img src="Images/HCI_Paper.png" alt="HCI International paper" />
+            </div>
+            <div class="gallery-text">
+              <h2>Enhancing Athletic Performance through AI: An Iterative Prompt Engineering Approach for LLM-Based Coaching Feedback</h2>
+              <p class="gallery-meta">HCI International 2025 · First author</p>
+              <p><strong>Bullard, E.</strong>, Khan, N., &amp; Sarkar, N. (2025). Communications in Computer and Information Science, 2529, 251–255.</p>
+              <p><a href="https://doi.org/10.1007/978-3-031-94171-9_22" class="web-link" target="_blank">Read the paper (DOI) →</a> · <a href="https://drive.google.com/file/d/1gnGeuVR1UI8Ib8DawtSozORl6djj8ptQ/view?usp=sharing" class="web-link" target="_blank">Free copy</a></p>
+            </div>
+          </article>
         </div>
-      </a>
-
-      <a href="https://doi.org/10.3390/s26237742" target="_blank" class="project-link">
-        <div class="project-box">
-          <div class="project-description">
-            <h2>Skill Profiling with Attributable Reasoning (SPAR): A Wearable Analysis System for Boxing</h2>
-            <p>Khan, N., Wang, H. D., <strong>Bullard, E. F.</strong>, Ghosh, R., Haan, R., Agrawal, A., Ma, M., &amp;
-              Sarkar, N. (2026). Published in <em>Sensors</em>, 26(23), 7742.</p>
-          </div>
-          <div class="project-image">
-            <img src="Images/sensors-img.png" alt="SPAR paper in Sensors" />
-          </div>
-        </div>
-      </a>
-
-      <a href="https://doi.org/10.1007/978-3-031-94171-9_22" target="_blank" class="project-link">
-        <div class="project-box">
-          <div class="project-description">
-            <h2>Enhancing Athletic Performance through AI: An Iterative Prompt Engineering Approach for LLM-Based
-              Coaching
-              Feedback</h2>
-            <p><strong>Bullard, E.</strong>, Khan, N., &amp; Sarkar, N. (2025). Published in HCI International 2025
-              Proceedings, Communications in Computer and Information Science, 2529. This first-author paper presents
-              a systematic approach to designing LLM-based coaching systems.</p>
-          </div>
-          <div class="project-image">
-            <img src="Images/HCI_Paper.png" alt="HCI Paper" />
-          </div>
-        </div>
-      </a>
-      <p class="research-text" style="padding-top: 20px;">
-        If the link above does not allow access, please <a
-          href="https://drive.google.com/file/d/1gnGeuVR1UI8Ib8DawtSozORl6djj8ptQ/view?usp=sharing" class="web-link"
-          target="_blank">access my paper here.</a>
-      </p>
+        <button class="carousel-btn next" aria-label="Next">&#8250;</button>
+        <p class="carousel-count"></p>
+      </div>
 
       <p class="research-text" style="padding-top: 20px;">
         My research interests span Human-Computer Interaction, human-AI interaction, AI in education and mentorship,
@@ -321,7 +293,7 @@
       </p>
     </section>
   </div>
-  <script src="script.js"></script>
+  <script src="script.js?v=3"></script>
 </body>
 
 </html>

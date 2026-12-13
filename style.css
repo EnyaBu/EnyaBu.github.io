@@ -130,61 +130,16 @@ body {
 }
 
 /* -----------------------------------------------------
-   Project Cards
------------------------------------------------------ */
-
-.project-link {
-  text-decoration: none;
-  color: inherit;
-  width: 100%;
-  display: flex;
-  justify-content: center;
-}
-
-.project-box {
-  display: flex;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 14px;
-  padding: 25px;
-  width: 100%;
-  max-width: var(--max-width);
-  margin-bottom: 40px;
-  backdrop-filter: blur(4px);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.project-description {
-  text-align: left;
-  flex: 1;
-  padding-right: 25px;
-}
-
-.project-box:hover {
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
-  transform: scale(1.02);
-  background: rgba(255, 255, 255, 0.06);
-}
-
-.project-image img {
-  width: 260px;
-  border-radius: 10px;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
-}
-
-/* -----------------------------------------------------
-   Gallery Carousel (Research + Industry Experience)
+   Gallery Carousel (used by every section)
 ----------------------------------------------------- */
 
 .carousel {
-  position: relative;
   width: 100%;
-  max-width: var(--max-width);
+  max-width: calc(var(--max-width) + 120px);
   display: grid;
-  grid-template-columns: 48px 1fr 48px;
+  grid-template-columns: 60px minmax(0, 1fr) 60px;
   align-items: center;
-  gap: 16px;
-  margin-bottom: 40px;
+  margin-bottom: 30px;
 }
 
 .carousel-track {
@@ -202,6 +157,7 @@ body {
 
 .gallery-card {
   flex: 0 0 100%;
+  min-width: 0;
   scroll-snap-align: center;
   box-sizing: border-box;
   display: flex;
@@ -214,8 +170,8 @@ body {
 }
 
 .gallery-image {
-  flex: 0 0 42%;
-  aspect-ratio: 4 / 3;
+  flex: 0 0 40%;
+  height: 320px;
   border-radius: 10px;
   overflow: hidden;
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
@@ -255,6 +211,7 @@ body {
 
 .gallery-text {
   flex: 1;
+  min-width: 0;
   text-align: left;
 }
 
@@ -274,33 +231,58 @@ body {
   opacity: 0.8;
 }
 
+/* Publications: same width, shorter cards */
+.carousel.compact .gallery-card {
+  padding: 18px 25px;
+}
+
+.carousel.compact .gallery-image {
+  flex-basis: 22%;
+  height: 170px;
+}
+
+.carousel.compact .gallery-image img {
+  object-position: top;
+}
+
+.carousel.compact .gallery-text h2 {
+  font-size: 1.25rem;
+}
+
+.carousel.compact .gallery-text p {
+  font-size: 0.98rem;
+  line-height: 1.5;
+  margin: 6px 0;
+}
+
+/* Minimal arrows: just the chevrons in light green */
 .carousel-btn {
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
+  justify-self: center;
+  background: none;
   border: none;
-  background: rgba(100, 130, 110, 0.85);
-  color: var(--white);
-  font-size: 2rem;
+  box-shadow: none;
+  padding: 0 8px;
+  color: #8bc5a0;
+  font-size: 3.2rem;
   line-height: 1;
   cursor: pointer;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-  transition: opacity 0.2s ease, transform 0.2s ease;
+  transition: color 0.2s ease, opacity 0.2s ease;
 }
 
 .carousel-btn:hover:not(:disabled) {
-  transform: scale(1.08);
+  color: #a3d9b5;
 }
 
 .carousel-btn:disabled {
-  opacity: 0.3;
+  opacity: 0.25;
   cursor: default;
 }
 
 .carousel-count {
   grid-column: 2;
-  margin: 4px 0 0;
-  opacity: 0.7;
+  margin: 10px 0 0;
+  font-size: 0.9rem;
+  opacity: 0.6;
 }
 
 /* -----------------------------------------------------
@@ -326,6 +308,7 @@ body {
   color: #a3d9b5;
 }
 
+
 /* -----------------------------------------------------
    Responsive
 ----------------------------------------------------- */
@@ -336,23 +319,16 @@ body {
     text-align: center;
   }
 
-  .project-box {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .project-description {
-    padding-right: 0;
-    margin-bottom: 20px;
-  }
-
-  .gallery-card {
+  .gallery-card,
+  .carousel.compact .gallery-card {
     flex-direction: column;
     align-items: stretch;
   }
 
-  .gallery-image {
+  .gallery-image,
+  .carousel.compact .gallery-image {
     flex-basis: auto;
+    height: 220px;
   }
 
   .content-wrapper {
@@ -368,18 +344,16 @@ body {
   }
 
   .section {
-    padding: 100px 20px;
+    padding: 100px 10px;
   }
 
   .carousel {
-    grid-template-columns: 36px 1fr 36px;
-    gap: 8px;
+    grid-template-columns: 32px minmax(0, 1fr) 32px;
   }
 
   .carousel-btn {
-    width: 36px;
-    height: 36px;
-    font-size: 1.5rem;
+    font-size: 2.4rem;
+    padding: 0;
   }
 
   .gallery-card {
