@@ -173,25 +173,139 @@ body {
 }
 
 /* -----------------------------------------------------
-   Research Section
+   Gallery Carousel (Research + Industry Experience)
 ----------------------------------------------------- */
 
-.experience-list {
+.carousel {
+  position: relative;
   width: 100%;
-  display: flex;
-  flex-direction: column;
+  max-width: var(--max-width);
+  display: grid;
+  grid-template-columns: 48px 1fr 48px;
   align-items: center;
-  margin-top: 20px;
+  gap: 16px;
+  margin-bottom: 40px;
 }
 
-.experience-section > img,
-.research-section img {
-  width: 70%;
-  max-width: 650px;
-  border-radius: 12px;
-  margin: 25px 0;
-  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.25);
+.carousel-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  border-radius: 14px;
 }
+
+.carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+.gallery-card {
+  flex: 0 0 100%;
+  scroll-snap-align: center;
+  box-sizing: border-box;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+}
+
+.gallery-image {
+  flex: 0 0 42%;
+  aspect-ratio: 4 / 3;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+.gallery-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Screenshots: show the whole image instead of cropping */
+.gallery-image.contain {
+  background: #fbf9f6;
+}
+
+.gallery-image.contain img {
+  object-fit: contain;
+}
+
+.gallery-image.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(139, 197, 160, 0.25), rgba(100, 130, 110, 0.15));
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.gallery-image.placeholder span {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--cream);
+  opacity: 0.85;
+  padding: 0 20px;
+}
+
+.gallery-text {
+  flex: 1;
+  text-align: left;
+}
+
+.gallery-text h2 {
+  margin: 0 0 6px;
+  font-size: 1.5rem;
+}
+
+.gallery-text p {
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.gallery-text .gallery-meta {
+  margin-top: 0;
+  font-style: italic;
+  opacity: 0.8;
+}
+
+.carousel-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(100, 130, 110, 0.85);
+  color: var(--white);
+  font-size: 2rem;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.carousel-btn:hover:not(:disabled) {
+  transform: scale(1.08);
+}
+
+.carousel-btn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.carousel-count {
+  grid-column: 2;
+  margin: 4px 0 0;
+  opacity: 0.7;
+}
+
+/* -----------------------------------------------------
+   Research Section
+----------------------------------------------------- */
 
 .research-text {
   max-width: 900px;
@@ -232,6 +346,15 @@ body {
     margin-bottom: 20px;
   }
 
+  .gallery-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .gallery-image {
+    flex-basis: auto;
+  }
+
   .content-wrapper {
     max-width: 100%;
   }
@@ -246,5 +369,20 @@ body {
 
   .section {
     padding: 100px 20px;
+  }
+
+  .carousel {
+    grid-template-columns: 36px 1fr 36px;
+    gap: 8px;
+  }
+
+  .carousel-btn {
+    width: 36px;
+    height: 36px;
+    font-size: 1.5rem;
+  }
+
+  .gallery-card {
+    padding: 18px;
   }
 }
