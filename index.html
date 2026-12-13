@@ -13,6 +13,7 @@
   <nav class="floating-nav">
     <a href="#about">About</a>
     <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
     <a href="#research">Research</a>
     <a href="mailto:enya.f.bullard@gmail.com">Contact</a>
   </nav>
@@ -28,11 +29,13 @@
         <div class="about-text-content">
           <h1>Welcome!</h1>
           <p>
-            Hi! I'm Enya, and I'm passionate about building thoughtful
-            technology that supports people. I'm especially interested in
-            human-computer interaction and using AI responsibly to enhance
-            everyday life. I love designing, learning, and making an impact
-            through research and code.
+            Hi! I'm Enya, a Ph.D. student in Computational Media at UC Santa Cruz and an NSF Graduate Research
+            Fellow. I'm passionate about building thoughtful technology that supports people, and I'm especially
+            interested in human-computer interaction and using AI responsibly to enhance everyday life.
+          </p>
+          <p>
+            Before UCSC, I earned my B.S. in Computer Science and Applied Mathematics (minor in Data Science) at
+            Vanderbilt University. I love designing, learning, and making an impact through research and code.
           </p>
         </div>
       </div>
@@ -105,33 +108,88 @@
       </a>
     </section>
 
+    <!-- INDUSTRY EXPERIENCE SECTION -->
+    <section id="experience" class="section experience-section">
+      <h1>Industry Experience</h1>
+
+      <h2 style="font-size: 1.8rem;">Software Engineer Intern, Iron Galaxy Studios</h2>
+      <p class="research-text"><em>May 2025 – August 2025 · Nashville, TN</em></p>
+      <img src="Images/iron-galaxy-internship-image.jpg" alt="Iron Galaxy Studios intern cohort" />
+      <p class="research-text">
+        I developed C++ gameplay mechanics in Unreal Engine for a AAA sports title, including AI bot behavior.
+        Working in a 14-person agile team, I shipped integrated features on schedule.
+      </p>
+
+      <div class="experience-list">
+        <div class="project-box">
+          <div class="project-description">
+            <h2>AI Automation Engineer, Actual Insight</h2>
+            <p><em>January 2026 – September 2026</em></p>
+            <p>
+              I built n8n pipelines with AI agents to automate business workflows, working with stakeholders to
+              scope them.
+            </p>
+          </div>
+        </div>
+
+        <div class="project-box">
+          <div class="project-description">
+            <h2>Software Engineer, Arrowz</h2>
+            <p><em>May 2024 – October 2024</em></p>
+            <p>I led design and development of a React Native note-taking app supporting student mental health.</p>
+          </div>
+        </div>
+
+        <div class="project-box">
+          <div class="project-description">
+            <h2>3D Web Developer Intern, Jumpstart</h2>
+            <p><em>June 2024 – August 2024</em></p>
+            <p>I built an interactive 3D storefront for Freedom Company with React, Three.js and Node.js.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="research" class="section research-section">
       <h1>My Research</h1>
 
       <p class="research-text">
         My research focuses on Human-Computer Interaction, particularly examining how we can design AI systems to
-        support people's well-being and work.
+        support people's well-being, learning, and work.
+      </p>
+
+      <h2 style="padding-top: 30px; font-size: 1.8rem; color: var(--cream);">AI-Personalized Mentorship at Scale
+        (Tech4Good, UC Santa Cruz)</h2>
+      <img src="Images/mentor-login.png" alt="Mentor platform sign-in page" />
+
+      <p class="research-text">
+        As a graduate researcher in the Tech4Good lab at UC Santa Cruz, I lead research with Dr. David Lee on how
+        AI-personalized messages that extend a mentor's voice shape students' experience in large-group sessions.
+        Mentors want to be there for every student, but there's only so much time. This project explores how AI can
+        help a mentor's guidance reach each student personally while keeping it authentically theirs.
+      </p>
+
+      <p class="research-text">
+        I direct a team of four undergraduates, running standups, delegating tasks and contributing code. We are
+        targeting UIST 2027.
       </p>
 
       <h2 style="padding-top: 30px; font-size: 1.8rem; color: var(--cream);">Context Sharing in Large Language Models
         (UCLA HCI Research)</h2>
 
       <p class="research-text">
-        I am currently collaborating with <a href="https://hci.ucla.edu/#aboutus" class="web-link">UCLA's HCI Research
-          group</a> under Dr. Xiang 'Anthony' Chen on a study examining user perceptions of context
-        sharing in large language model systems. Context sharing is the idea of pooling together user histories with an
-        LLM. This research investigates how we can balance collective intelligence and collaboration while maintaining
-        personal autonomy and privacy, especially as we move into an increasingly distributed world.
+        With <a href="https://hci.ucla.edu/#aboutus" class="web-link">UCLA's HCI Research group</a>, advised by
+        Dr. Xiang 'Anthony' Chen, I studied when users accept LLMs sharing their conversation histories with others.
+        Context sharing is the idea of pooling together user histories with an LLM, and it raises the question of
+        how we can balance collective intelligence with personal autonomy and privacy.
       </p>
 
       <p class="research-text">
-        Using Wizard-of-Oz methodology, I conduct user studies across multiple domains including resume assistance,
-        mental health support, and diet advice to understand when context sharing feels helpful versus invasive to
-        users. My research examines how different framings of data sharing, levels of transparency, and domain-specific
-        sensitivities shape user comfort and trust in AI systems. I am analyzing qualitative data from participant
-        interviews to identify design principles for context-aware AI that balances personalization benefits with
-        privacy concerns.
-        This work is being prepared for submission to CHI 2026 LBW.
+        I designed and ran a Wizard-of-Oz study (N=10) across domains including resume assistance, mental health
+        support, and diet advice, and owned the IRB protocol, recruitment and qualitative analysis. Most
+        participants preferred aggregated statistics to individual anecdotes, pointing to an LLM-specific trust
+        mechanism. This work became my first-author paper, "E Contextibus Unum: When Should Your AI Share Your
+        Information With Others?", published at AHFE 2026.
       </p>
       <img src="Images/Community_Insight.png" alt="Research presentation" />
       <img src="Images/Consent_Banner.png" alt="Research presentation" />
@@ -152,7 +210,7 @@
         Online safety is a critical issue given teens' vulnerability to cyberbullying, privacy breaches, and exposure to
         inappropriate content on social media. To improve digital safety, our project evaluated safety interventions
         such as warning popups and content moderation features through a Wizard-of-Oz study using a simulated social
-        media platform. As a research assistant, I recruited teen participants,
+        media platform. As a research assistant, I recruited 20+ teen participants through schools and social media,
         facilitated sessions, and collected qualitative data on their decision-making processes. I helped identify three
         effective nudge strategies in our results: (1) offering multiple safety options (flag, block, report), (2)
         implementing sensitivity filters for offensive content, and (3) providing public visibility cues that make risky
@@ -173,29 +231,51 @@
         feedback.
         My first-author paper, "Enhancing Athletic Performance through AI: An Iterative Prompt Engineering Approach for
         LLM-Based Coaching Feedback," presented at HCI International 2025, introduces a systematic methodology for
-        engineering effective prompts that generate contextually appropriate, actionable coaching guidance. <a
+        engineering an LLM coach that gives contextually appropriate, actionable guidance from movement data and
+        athlete conversation. <a
           href="https://drive.google.com/file/d/1cKbw3y0KYZVK5cSVvKAturen_La1XCk3/view?usp=sharing" class="web-link"
           target="_blank">View my research poster here.</a>
       </p>
 
       <p class="research-text">
-        This work combines technical system development with interpretive analysis of how users perceive and respond to
-        AI-generated feedback. I developed evaluation frameworks to assess feedback quality across dimensions of
-        specificity, actionability, and motivational tone. 
-        Additionally, I investigated Siamese neural networks for detecting subtle differences in athletic movement
-        patterns, enabling more precise, data-driven coaching interventions. 
+        I also built machine learning pipelines for wearable IMU data to analyze athletic motion, and developed
+        Siamese networks (CNNs, RNNs) to compare low- and high-quality movements. This work contributed to SPAR
+        (Skill Profiling with Attributable Reasoning), a wearable analysis system for boxing published in
+        <em>Sensors</em>.
       </p>
 
       <h2 style="padding-top: 40px; font-size: 1.8rem; color: var(--cream);">Publications & Writing Samples</h2>
 
-      <a href="https://link.springer.com/chapter/10.1007/978-3-031-94171-9_22" target="_blank" class="project-link">
+      <a href="https://doi.org/10.54941/ahfe1008262" target="_blank" class="project-link">
+        <div class="project-box">
+          <div class="project-description">
+            <h2>E Contextibus Unum: When Should Your AI Share Your Information With Others?</h2>
+            <p><strong>Bullard, E.</strong>, Chen, X. (2026). Published in Human Factors in Design, Engineering,
+              and Computing, AHFE 2026 International Conference, AHFE Open Access vol. 238. This first-author paper
+              examines when users accept LLMs sharing their conversation histories.</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://doi.org/10.3390/s26237742" target="_blank" class="project-link">
+        <div class="project-box">
+          <div class="project-description">
+            <h2>Skill Profiling with Attributable Reasoning (SPAR): A Wearable Analysis System for Boxing</h2>
+            <p>Khan, N., Wang, H. D., <strong>Bullard, E. F.</strong>, Ghosh, R., Haan, R., Agrawal, A., Ma, M., &amp;
+              Sarkar, N. (2026). Published in <em>Sensors</em>, 26(23), 7742.</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://doi.org/10.1007/978-3-031-94171-9_22" target="_blank" class="project-link">
         <div class="project-box">
           <div class="project-description">
             <h2>Enhancing Athletic Performance through AI: An Iterative Prompt Engineering Approach for LLM-Based
               Coaching
               Feedback</h2>
-            <p>Published in HCI International 2025 Proceedings. This first-author paper presents a systematic approach
-              to designing LLM-based coaching systems. </p>
+            <p><strong>Bullard, E.</strong>, Khan, N., &amp; Sarkar, N. (2025). Published in HCI International 2025
+              Proceedings, Communications in Computer and Information Science, 2529. This first-author paper presents
+              a systematic approach to designing LLM-based coaching systems.</p>
           </div>
           <div class="project-image">
             <img src="Images/HCI_Paper.png" alt="HCI Paper" />
@@ -209,11 +289,12 @@
       </p>
 
       <p class="research-text" style="padding-top: 20px;">
-        My research interests span Human-Computer Interaction, Artificial Intelligence, Machine Learning, Natural
-        Language Processing, Deep Learning, Neural Networks, Computer Vision, and Time Series Analysis.
+        My research interests span Human-Computer Interaction, human-AI interaction, AI in education and mentorship,
+        privacy and trust in LLM systems, and machine learning for wearable sensing.
       </p>
     </section>
-    <script src="script.js"></script>
+  </div>
+  <script src="script.js"></script>
 </body>
 
 </html>

@@ -176,6 +176,15 @@ body {
    Research Section
 ----------------------------------------------------- */
 
+.experience-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.experience-section > img,
 .research-section img {
   width: 70%;
   max-width: 650px;
